@@ -402,7 +402,7 @@ export function App() {
                   className="stat-badge top-4 right-0 translate-x-1/4 bg-indigo-600 text-white border-indigo-400/30"
                 >
                   <span className="text-lg mb-0.5">🏆</span>
-                  <p className="text-[10px] font-bold uppercase tracking-wider">Senior Developer</p>
+                  <p className="text-[10px] font-bold uppercase tracking-wider">Developer</p>
                 </motion.div>
 
                 {/* Apps Shipped Badge */}
@@ -528,7 +528,7 @@ export function App() {
                 {
                   icon: <SiGit className="w-7 h-7" />,
                   title: 'My Approach',
-                  desc: 'Clean architecture, scalable code, and attention to detail. I follow best practices with BLoC/GetX state management, CI/CD pipelines, and thorough testing for production-ready apps.',
+                  desc: 'Clean architecture, scalable code, and attention to detail. I follow best practices with RiverPod/GetX state management, CI/CD pipelines, and thorough testing for production-ready apps.',
                 },
               ].map((item, i) => (
                 <motion.div
