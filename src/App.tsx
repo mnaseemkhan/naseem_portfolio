@@ -249,7 +249,7 @@ export function App() {
       title: 'Mobile Application Developer',
       company: 'Codergize',
       location: 'Pakistan',
-      period: 'Feb 2025 – Present',
+      period: 'Feb 2025 – July 2026',
       desc: 'Leading Flutter development for multiple high-traffic applications, focusing on scalable architecture and performance optimization.',
       tags: ['Flutter', 'Clean Architecture', 'API Integration', 'Payment Methods', 'Firebase', 'Maps'],
     },
